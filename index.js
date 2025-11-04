@@ -60,28 +60,24 @@ console.log("mysql connected");
 
 
 // await db.q8ery(`delete from student where name="sachin"`)
-
 // console.log("deleted");
 
-const server = express();
-const port = 8000;
+// const server = express();
+// const port = 8000;
 
 
-server.get("/user",async(req,res)=>{
-    try{
-        let [data] = await db.query(`select * from student`);
-        res.json(data)
+// server.get("/user",async(req,res)=>{
+//     try{
+//         let [data] = await db.query(`select * from student`);
+//         res.json(data)
 
-    }catch(error){
-        console.log(error);
-        res.json({
-            message:"users is not found"
-        })
-    }
-    
-        
-})
-
+//     }catch(error){
+//         console.log(error);
+//         res.json({
+//             message:"users is not found"
+//         })
+//     }     
+// })
 
 
 server.listen(port,()=>{
